@@ -1,0 +1,408 @@
+.payments-page {
+    width: 100%;
+}
+
+.payments-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.payments-heading h1 {
+    margin: 0 0 8px;
+    color: #153b59;
+    font-size: 27px;
+}
+
+.payments-heading p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+.payment-refresh {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #176fa3;
+    color: white;
+    cursor: pointer;
+}
+
+.payment-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.payment-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.payment-summary>div {
+    padding: 20px;
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.payment-summary span {
+    display: block;
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.payment-summary strong {
+    display: block;
+    color: #153b59;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+}
+
+.payment-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.payment-toolbar input,
+.payment-toolbar select {
+    padding: 12px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    background: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.payment-toolbar input {
+    flex: 1;
+    min-width: 0;
+}
+
+.payment-toolbar select {
+    min-width: 190px;
+}
+
+.payment-toolbar input:focus,
+.payment-toolbar select:focus {
+    border-color: #176fa3;
+}
+
+.payment-table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+.payment-table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+}
+
+.payment-table th,
+.payment-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f5;
+    font-size: 13px;
+}
+
+.payment-table th {
+    background: #f7f9fc;
+    color: #536779;
+    white-space: nowrap;
+}
+
+.payment-table td {
+    color: #526779;
+}
+
+.payment-table tbody tr:hover {
+    background: #f8fbfd;
+}
+
+.payment-table td strong {
+    display: block;
+    color: #153b59;
+    margin-bottom: 5px;
+}
+
+.payment-table td small {
+    display: block;
+    color: #8492a2;
+}
+
+.payment-code {
+    color: #176fa3 !important;
+    font-weight: 600;
+}
+
+.payment-amount {
+    color: #153b59 !important;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.payment-status {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.payment-status.pending {
+    color: #9a6500;
+    background: #fff2d9;
+}
+
+/* Trạng thái đã hết hạn */
+.payment-status.expired {
+    color: #b42318;
+    background: #fee2e2;
+}
+
+/* Đang chờ hoàn tiền */
+.payment-status.refund_pending {
+    color: #9a6500;
+    background: #fff2d9;
+}
+
+/* Đã thanh toán trễ hạn */
+.payment-status.paid_late {
+    color: #9a6500;
+    background: #fff2d9;
+}
+
+/* Cần kiểm tra giao dịch */
+.payment-status.review_required {
+    color: #7044ae;
+    background: #f0eaff;
+}
+
+
+.payment-status.paid {
+    color: #16824c;
+    background: #e2f7eb;
+}
+
+.payment-status.failed,
+.payment-status.cancelled {
+    color: #b42318;
+    background: #fee2e2;
+}
+
+.payment-status.refunded {
+    color: #7044ae;
+    background: #f0eaff;
+}
+
+.payment-detail-button {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #e5f1ff;
+    color: #1766a0;
+    cursor: pointer;
+}
+
+.payment-detail-button:hover {
+    background: #d5e9fc;
+}
+
+.payment-empty {
+    padding: 35px !important;
+    text-align: center !important;
+    color: #8a98a8 !important;
+}
+
+.payment-result-count {
+    margin-top: 12px;
+    text-align: right;
+    color: #8492a2;
+    font-size: 12px;
+}
+
+.payment-message {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.payment-message.error {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.payment-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.payment-modal {
+    width: 100%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px;
+    border-radius: 13px;
+    background: white;
+}
+
+.payment-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 22px;
+}
+
+.payment-modal-header h2 {
+    margin: 0 0 7px;
+    color: #153b59;
+    font-size: 21px;
+}
+
+.payment-modal-header p {
+    margin: 0;
+    color: #8290a0;
+    font-size: 13px;
+}
+
+.payment-modal-close {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.payment-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.payment-detail-grid>div {
+    padding: 13px;
+    border-radius: 8px;
+    background: #f8fafc;
+    min-width: 0;
+}
+
+.payment-detail-grid span {
+    display: block;
+    margin-bottom: 7px;
+    color: #8290a0;
+    font-size: 12px;
+}
+
+.payment-detail-grid strong {
+    color: #153b59;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.payment-detail-grid .payment-detail-status {
+    background: #e2f7eb;
+}
+
+.payment-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.payment-modal-actions button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #176fa3;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 950px) {
+    .payment-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .payments-heading,
+    .payment-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .payment-summary,
+    .payment-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Nhóm nút thao tác */
+.payment-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+/* Nút hoàn tiền */
+.payment-refund-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 7px;
+    background: #fff2d9;
+    color: #9a6500;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.payment-refund-button:hover {
+    background: #ffe4ad;
+}
+
+.payment-refund-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Thông báo thành công */
+.payment-message.success {
+    color: #166534;
+    background: #dcfce7;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Nút đóng cửa sổ chi tiết */
+.payment-close-button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #e5e7eb !important;
+    color: #374151 !important;
+    cursor: pointer;
+}

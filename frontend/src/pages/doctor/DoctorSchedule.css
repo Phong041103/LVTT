@@ -1,0 +1,981 @@
+.doctor-schedule-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #25445e;
+}
+
+.doctor-schedule-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.doctor-schedule-heading h1 {
+    margin: 0 0 7px;
+    color: #193e5d;
+    font-size: 25px;
+}
+
+.doctor-schedule-heading p,
+.ds-panel-heading p,
+.ds-filter-row p,
+.ds-rule-heading p {
+    margin: 0;
+    color: #8191a1;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.ds-primary-button,
+.ds-secondary-button,
+.ds-add-rule-button,
+.ds-edit-button,
+.ds-delete-button {
+    min-height: 38px;
+    padding: 0 16px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ds-primary-button {
+    border: 1px solid #1877a8;
+    color: white;
+    background: #1877a8;
+}
+
+.ds-primary-button:hover {
+    background: #12658f;
+}
+
+.ds-primary-button:disabled,
+.ds-delete-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ds-secondary-button {
+    border: 1px solid #d8e1e9;
+    color: #526a7e;
+    background: white;
+}
+
+.ds-message {
+    padding: 12px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.ds-message.error {
+    border: 1px solid #f1c6c6;
+    color: #a83232;
+    background: #fff0f0;
+}
+
+.ds-message.success {
+    border: 1px solid #bfe5d0;
+    color: #23764d;
+    background: #edfaf3;
+}
+
+/* Thống kê */
+
+.ds-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.ds-summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 18px;
+    border: 1px solid #e3eaf0;
+    border-radius: 9px;
+    background: white;
+}
+
+.ds-summary-card span {
+    color: #7b8fa1;
+    font-size: 12px;
+}
+
+.ds-summary-card strong {
+    color: #1c4c6c;
+    font-size: 27px;
+}
+
+/* Panel */
+
+.ds-panel {
+    padding: 20px;
+    border: 1px solid #e2eaf0;
+    border-radius: 10px;
+    background: white;
+}
+
+.ds-panel-heading,
+.ds-filter-row,
+.ds-rule-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.ds-panel-heading {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.ds-panel-heading h2,
+.ds-filter-row h2,
+.ds-rule-heading h3 {
+    margin: 0 0 5px;
+    color: #214761;
+    font-size: 16px;
+}
+
+.ds-close-button {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 7px;
+    color: #70869a;
+    background: #f0f4f7;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* Form */
+
+.ds-date-range,
+.ds-edit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.ds-edit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.doctor-schedule-page label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #536d82;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.doctor-schedule-page input,
+.doctor-schedule-page select {
+    width: 100%;
+    min-width: 0;
+    height: 39px;
+    padding: 0 11px;
+    box-sizing: border-box;
+    border: 1px solid #dce5ec;
+    border-radius: 6px;
+    outline: none;
+    color: #36546c;
+    background: white;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.doctor-schedule-page input:focus,
+.doctor-schedule-page select:focus {
+    border-color: #3995c0;
+    box-shadow: 0 0 0 3px rgba(57, 149, 192, 0.1);
+}
+
+.ds-rule-heading {
+    margin-bottom: 13px;
+}
+
+.ds-add-rule-button {
+    border: 1px solid #b8dced;
+    color: #176f9f;
+    background: #edf8fd;
+}
+
+.ds-add-rule-button:hover {
+    background: #dff2fb;
+}
+
+.ds-rule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ds-rule-row {
+    display: grid;
+    grid-template-columns: 1.1fr 1.2fr 1fr 1fr 35px;
+    align-items: end;
+    gap: 11px;
+    padding: 13px;
+    border: 1px solid #e8eef3;
+    border-radius: 8px;
+    background: #fafcfd;
+}
+
+.ds-remove-rule {
+    width: 34px;
+    height: 39px;
+    border: 1px solid #f0cccc;
+    border-radius: 6px;
+    color: #c04444;
+    background: #fff4f4;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.ds-remove-rule:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.ds-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Bộ lọc */
+
+.ds-filter-row {
+    align-items: flex-end;
+    margin-bottom: 18px;
+}
+
+.ds-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.ds-filters label {
+    min-width: 145px;
+}
+
+/* Danh sách lịch */
+
+.ds-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.ds-schedule-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 16px;
+    border: 1px solid #e5edf2;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.ds-schedule-main {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ds-date-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    color: #247aa6;
+    background: #eaf5fb;
+    font-size: 21px;
+}
+
+.ds-schedule-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.ds-schedule-info>strong {
+    color: #294e68;
+    font-size: 13px;
+}
+
+.ds-schedule-info>small {
+    color: #8999a8;
+    font-size: 11px;
+}
+
+.ds-shift {
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.ds-shift.morning {
+    color: #9b6b1e;
+    background: #fff4df;
+}
+
+.ds-shift.afternoon {
+    color: #62519b;
+    background: #f1edfc;
+}
+
+.ds-slot-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ds-slot {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 10px;
+    border: 1px solid #e1eaf0;
+    border-radius: 7px;
+    color: #3c5c72;
+    background: #f8fbfd;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.ds-slot small {
+    font-size: 9px;
+    font-weight: 400;
+}
+
+.ds-slot.available {
+    border-color: #cce8d8;
+    color: #26764d;
+    background: #f0faf4;
+}
+
+.ds-slot.used {
+    border-color: #f0dfc4;
+    color: #936522;
+    background: #fff8ed;
+}
+
+.ds-schedule-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f5;
+}
+
+.ds-edit-button {
+    min-height: 32px;
+    border: 1px solid #c9e1ef;
+    color: #176f9f;
+    background: #f0f8fc;
+}
+
+.ds-delete-button {
+    min-height: 32px;
+    border: 1px solid #efcccc;
+    color: #b13f3f;
+    background: #fff5f5;
+}
+
+.ds-empty {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #8294a4;
+    text-align: center;
+    font-size: 12px;
+}
+
+.ds-empty strong {
+    color: #38566e;
+    font-size: 13px;
+}
+
+.ds-empty p {
+    max-width: 350px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.ds-empty-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #247aa6;
+    background: #edf6fb;
+    font-size: 22px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .ds-rule-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ds-remove-rule {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .doctor-schedule-heading,
+    .ds-filter-row {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .doctor-schedule-heading .ds-primary-button {
+        width: 100%;
+    }
+
+    .ds-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .ds-date-range,
+    .ds-edit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ds-filters {
+        flex-direction: column;
+    }
+
+    .ds-filters label {
+        min-width: 0;
+    }
+
+    .ds-rule-row {
+        grid-template-columns: 1fr;
+    }
+
+    .ds-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .ds-form-actions button {
+        width: 100%;
+    }
+
+    .ds-panel {
+        padding: 15px;
+    }
+}
+
+/* Thanh công cụ khóa/mở khung giờ */
+.ds-slot-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 16px 0;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ds-slot-toolbar>span {
+    color: #475569;
+    font-size: 14px;
+}
+
+.ds-slot-toolbar>span strong {
+    color: #2563eb;
+    font-size: 16px;
+}
+
+.ds-slot-toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ds-slot-toolbar-actions button {
+    border: none;
+    border-radius: 7px;
+    padding: 9px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ds-slot-toolbar-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ds-block-button {
+    background: #dc2626;
+    color: white;
+}
+
+.ds-unblock-button {
+    background: #16a34a;
+    color: white;
+}
+
+.ds-clear-button {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+/* Khung giờ */
+.ds-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.ds-slot.unavailable {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.ds-slot.selected {
+    border: 2px solid #2563eb;
+    background: #eff6ff;
+}
+
+.ds-slot-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #475569;
+    cursor: pointer;
+}
+
+.ds-slot-checkbox input {
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .ds-slot-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .ds-slot-toolbar-actions button {
+        flex: 1;
+    }
+}
+
+/* ================================
+   DANH SÁCH LỊCH LÀM VIỆC
+================================ */
+
+.ds-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ds-schedule-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ds-schedule-card:hover {
+    border-color: #cbdcf2;
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.07);
+}
+
+/* Tiêu đề từng lịch */
+
+.ds-schedule-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.ds-schedule-card-header>div {
+    min-width: 0;
+}
+
+.ds-schedule-card-header strong {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* ================================
+   DANH SÁCH KHUNG GIỜ
+================================ */
+
+.ds-slot-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.ds-slot {
+    width: 104px;
+    min-height: 112px;
+    box-sizing: border-box;
+    padding: 11px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 7px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.ds-slot strong {
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #334155;
+}
+
+.ds-slot small {
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Còn trống */
+
+.ds-slot.available {
+    background: #f0fdf7;
+    border: 1px solid #b7ebce;
+}
+
+.ds-slot.available strong {
+    color: #087443;
+}
+
+.ds-slot.available small {
+    color: #15945b;
+}
+
+/* Đã khóa */
+
+.ds-slot.unavailable {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+}
+
+.ds-slot.unavailable strong {
+    color: #be123c;
+}
+
+.ds-slot.unavailable small {
+    color: #e11d48;
+}
+
+/* Đã đặt / đang giữ chỗ */
+
+.ds-slot.used {
+    background: #fff8ed;
+    border: 1px solid #fed7aa;
+}
+
+.ds-slot.used strong {
+    color: #b45309;
+}
+
+.ds-slot.used small {
+    color: #c2410c;
+}
+
+/* Được chọn */
+
+.ds-slot.selected {
+    background: #eff6ff;
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* ================================
+   CHECKBOX CHỌN KHUNG GIỜ
+================================ */
+
+.ds-slot-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    font-size: 11px;
+    color: #475569;
+    cursor: pointer;
+    user-select: none;
+}
+
+.ds-slot-checkbox input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+    margin: 0;
+    border: 1.5px solid #94a3b8;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.15s ease;
+}
+
+.ds-slot-checkbox input:checked {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.ds-slot-checkbox input:checked::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 5px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* ================================
+   NÚT SỬA / XÓA LỊCH
+================================ */
+
+.ds-schedule-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 9px;
+    padding-top: 12px;
+}
+
+.ds-schedule-actions button {
+    min-width: 58px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.ds-schedule-actions button:hover {
+    transform: translateY(-1px);
+}
+
+/* ================================
+   THANH KHÓA / MỞ KHÓA
+================================ */
+
+.ds-slot-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 13px 16px;
+    margin: 15px 0;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ds-slot-toolbar>span {
+    color: #475569;
+    font-size: 13px;
+}
+
+.ds-slot-toolbar>span strong {
+    color: #2563eb;
+    font-size: 16px;
+}
+
+.ds-slot-toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ds-slot-toolbar-actions button {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ds-slot-toolbar-actions button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    filter: brightness(0.96);
+}
+
+.ds-slot-toolbar-actions button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.ds-block-button {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ds-unblock-button {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ds-clear-button {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+    .ds-schedule-card {
+        padding: 13px;
+    }
+
+    .ds-slot-list {
+        gap: 8px;
+    }
+
+    .ds-slot {
+        width: calc(33.333% - 6px);
+        min-width: 95px;
+    }
+
+    .ds-slot-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .ds-slot {
+        width: calc(50% - 5px);
+    }
+
+    .ds-slot-toolbar-actions {
+        width: 100%;
+    }
+
+    .ds-slot-toolbar-actions button {
+        flex: 1;
+    }
+}
+
+/* ================================
+   PHÂN TRANG LỊCH LÀM VIỆC
+================================ */
+
+.ds-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e5eaf1;
+}
+
+.ds-pagination-info {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.ds-pagination-info strong {
+    color: #334155;
+    font-weight: 700;
+}
+
+.ds-pagination-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ds-page-button {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ds-page-button:hover:not(:disabled) {
+    border-color: #2563eb;
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.ds-page-button.active {
+    color: #ffffff;
+    background: #2563eb;
+    border-color: #2563eb;
+    box-shadow: 0 2px 5px rgba(37, 99, 235, 0.2);
+}
+
+.ds-page-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .ds-pagination {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ds-pagination-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

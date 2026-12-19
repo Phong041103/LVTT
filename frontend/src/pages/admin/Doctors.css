@@ -1,0 +1,424 @@
+.doctors-page {
+    width: 100%;
+}
+
+.doctors-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.doctors-heading h1 {
+    color: #153b59;
+    font-size: 27px;
+    margin: 0 0 8px;
+}
+
+.doctors-heading p {
+    color: #718096;
+    font-size: 14px;
+    margin: 0;
+}
+
+.doctor-add-button,
+.doctor-refresh-button {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 16px;
+    background: #176fa3;
+    color: white;
+    cursor: pointer;
+}
+
+.doctor-add-button:hover,
+.doctor-refresh-button:hover {
+    background: #105b87;
+}
+
+.doctor-refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.doctor-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.doctor-summary>div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #edf1f5;
+}
+
+.doctor-summary span {
+    display: block;
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.doctor-summary strong {
+    color: #153b59;
+    font-size: 26px;
+}
+
+.doctor-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.doctor-toolbar input,
+.doctor-toolbar select {
+    background: white;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+.doctor-toolbar input {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-toolbar select {
+    min-width: 190px;
+}
+
+.doctor-toolbar input:focus,
+.doctor-toolbar select:focus {
+    border-color: #176fa3;
+}
+
+.doctor-table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+.doctor-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+}
+
+.doctor-table th,
+.doctor-table td {
+    padding: 15px 13px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f5;
+    font-size: 13px;
+}
+
+.doctor-table th {
+    background: #f7f9fc;
+    color: #536779;
+    white-space: nowrap;
+}
+
+.doctor-table td {
+    color: #526779;
+}
+
+.doctor-table tbody tr:hover {
+    background: #f8fbfd;
+}
+
+.doctor-name {
+    color: #153b59 !important;
+    font-weight: 600;
+}
+
+.doctor-empty {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #8a98a8 !important;
+}
+
+.doctor-message {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.doctor-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.doctor-message.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.doctor-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.doctor-modal {
+    background: white;
+    width: 100%;
+    max-width: 760px;
+    max-height: 92vh;
+    overflow-y: auto;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.doctor-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 23px;
+}
+
+.doctor-modal-header h2 {
+    margin: 0 0 7px;
+    color: #153b59;
+    font-size: 21px;
+}
+
+.doctor-modal-header p {
+    margin: 0;
+    color: #8290a0;
+    font-size: 13px;
+}
+
+.doctor-close-button {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.doctor-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.doctor-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.doctor-form-group label {
+    color: #44576a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.doctor-form-group input,
+.doctor-form-group select,
+.doctor-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #dce4ec;
+    border-radius: 7px;
+    padding: 11px;
+    font: inherit;
+    outline: none;
+}
+
+.doctor-form-group input:focus,
+.doctor-form-group select:focus,
+.doctor-form-group textarea:focus {
+    border-color: #176fa3;
+}
+
+.doctor-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.doctor-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 23px;
+}
+
+.doctor-cancel-button,
+.doctor-save-button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.doctor-cancel-button {
+    background: #edf1f5;
+    color: #526779;
+}
+
+.doctor-save-button {
+    background: #176fa3;
+    color: white;
+}
+
+.doctor-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+
+    .doctors-heading,
+    .doctor-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .doctor-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-form-group.full-width {
+        grid-column: auto;
+    }
+}
+
+.doctor-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.doctor-delete-button {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: #b91c1c;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.doctor-delete-button:hover {
+    background: #fecaca;
+}
+
+/* Ảnh đại diện trong danh sách bác sĩ */
+
+.doctor-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 170px;
+}
+
+.doctor-list-avatar {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e1e9f0;
+}
+
+.doctor-list-avatar-fallback {
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: #176f9f;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Khu vực upload ảnh */
+
+.doctor-photo-form-group {
+    grid-column: 1 / -1;
+}
+
+.doctor-photo-upload-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.doctor-photo-preview {
+    width: 88px;
+    height: 88px;
+    flex: 0 0 88px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    border: 1px dashed #bfd0df;
+    border-radius: 12px;
+    color: #7890a5;
+    background: #f5f8fb;
+    font-size: 12px;
+}
+
+.doctor-photo-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.doctor-photo-file-control {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.doctor-photo-file-control input[type="file"] {
+    max-width: 100%;
+    font-size: 12px;
+}
+
+.doctor-photo-file-control small {
+    color: #71849a;
+    font-size: 11px;
+}
+
+.field-error {
+    display: block;
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.input-error {
+    border: 1px solid #dc2626 !important;
+}
+
+.input-error:focus {
+    outline: 1px solid #dc2626;
+}
+.doctor-introduction-count {
+    color: #84909b;
+    font-size: 11px;
+    text-align: right;
+}
+
+.doctor-form-group textarea[name="introduction"] {
+    min-height: 140px;
+    line-height: 1.7;
+    resize: vertical;
+}

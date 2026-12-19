@@ -1,0 +1,283 @@
+.doctor-reviews-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    color: #1e293b;
+}
+
+.doctor-reviews-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.doctor-reviews-heading h1 {
+    margin: 0 0 7px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.doctor-reviews-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.doctor-review-refresh {
+    padding: 10px 16px;
+    border: 1px solid #dbe3ed;
+    border-radius: 9px;
+    background: white;
+    color: #334155;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.doctor-review-refresh:hover {
+    background: #f1f5f9;
+}
+
+.doctor-review-refresh:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.doctor-review-error {
+    padding: 13px 16px;
+    border-radius: 9px;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.doctor-review-statistics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.doctor-review-stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.doctor-review-stat-card>span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.doctor-review-stat-card>strong {
+    font-size: 27px;
+    color: #0f172a;
+}
+
+.doctor-review-stat-card small {
+    font-size: 12px;
+    color: #64748b;
+}
+
+
+.doctor-review-stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.doctor-review-rating {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 11px;
+}
+
+
+.doctor-review-panel {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.doctor-review-panel-heading {
+    padding: 20px 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.doctor-review-panel-heading h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.doctor-review-panel-heading p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.doctor-review-filters {
+    display: flex;
+    gap: 12px;
+    padding: 17px 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.doctor-review-filters input,
+.doctor-review-filters select {
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    background: white;
+}
+
+.doctor-review-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-review-filters input:focus,
+.doctor-review-filters select:focus {
+    border-color: #2563eb;
+}
+
+.doctor-review-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.doctor-review-item {
+    display: flex;
+    gap: 16px;
+    padding: 21px 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.doctor-review-avatar {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.doctor-review-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-review-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.doctor-review-top strong {
+    font-size: 14px;
+}
+
+.doctor-review-meta {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.doctor-review-date {
+    font-size: 12px;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.doctor-review-rating {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 11px;
+}
+
+.doctor-review-rating strong {
+    font-size: 12px;
+    color: #475569;
+}
+
+.doctor-review-comment {
+    margin: 11px 0 0;
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.doctor-review-empty {
+    padding: 45px 20px;
+    text-align: center;
+    color: #64748b;
+}
+
+.doctor-review-empty>div {
+    font-size: 38px;
+    color: #f59e0b;
+}
+
+.doctor-review-empty strong {
+    display: block;
+    margin: 10px 0;
+    color: #334155;
+}
+
+.doctor-review-empty p {
+    max-width: 450px;
+    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.doctor-review-result-count {
+    padding: 14px 22px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+@media (max-width: 1000px) {
+    .doctor-review-statistics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .doctor-reviews-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .doctor-review-filters {
+        flex-direction: column;
+    }
+
+    .doctor-review-top {
+        flex-direction: column;
+    }
+
+    .doctor-review-statistics {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .doctor-review-item {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,251 @@
+
+.accounts-page {
+    width: 100%;
+}
+
+.accounts-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.accounts-heading h1 {
+    color: #153b59;
+    font-size: 27px;
+    margin: 0 0 8px;
+}
+
+.accounts-heading p {
+    color: #718096;
+    font-size: 14px;
+    margin: 0;
+}
+
+.account-refresh-button {
+    background: #176fa3;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.account-refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.account-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.account-summary > div {
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.account-summary span {
+    display: block;
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.account-summary strong {
+    color: #153b59;
+    font-size: 26px;
+}
+
+.account-filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.account-filters input,
+.account-filters select {
+    background: white;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+.account-filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.account-filters select {
+    min-width: 170px;
+}
+
+.account-filters input:focus,
+.account-filters select:focus {
+    border-color: #176fa3;
+}
+
+.account-table-wrapper {
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.account-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.account-table th,
+.account-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f5;
+    font-size: 13px;
+}
+
+.account-table th {
+    background: #f7f9fc;
+    color: #536779;
+    white-space: nowrap;
+}
+
+.account-table td {
+    color: #526779;
+}
+
+.account-table tbody tr:hover {
+    background: #f8fbfd;
+}
+
+.account-email {
+    color: #153b59 !important;
+    font-weight: 600;
+}
+
+.current-account-label {
+    display: block;
+    font-size: 11px;
+    color: #8492a2;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.account-role,
+.account-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.account-role.admin {
+    background: #f0eaff;
+    color: #7044ae;
+}
+
+.account-role.doctor {
+    background: #e5f1ff;
+    color: #1766a0;
+}
+
+.account-role.patient {
+    background: #e5f7ed;
+    color: #16824c;
+}
+
+.account-status.active {
+    background: #e2f7eb;
+    color: #16824c;
+}
+
+.account-status.inactive {
+    background: #fff2d9;
+    color: #9a6500;
+}
+
+.account-status.locked {
+    background: #fee2e2;
+    color: #b42318;
+}
+
+.account-action {
+    border: none;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.account-action.lock {
+    background: #fee2e2;
+    color: #b42318;
+}
+
+.account-action.activate {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.account-action:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.account-current-note {
+    color: #8492a2;
+    font-size: 12px;
+}
+
+.account-empty {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #8a98a8 !important;
+}
+
+.account-result-count {
+    text-align: right;
+    color: #8492a2;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.account-message {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.account-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.account-message.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+@media (max-width: 750px) {
+    .accounts-heading,
+    .account-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .account-summary {
+        grid-template-columns: 1fr;
+    }
+}

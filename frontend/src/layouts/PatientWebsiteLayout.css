@@ -1,0 +1,391 @@
+
+.patient-site {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #131b2e;
+    background: #faf8ff;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+.patient-container {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.patient-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 8px rgba(0,0,0,.05);
+}
+
+.patient-topbar {
+    background: #f2f3ff;
+    color: #3f4850;
+    font-size: 11px;
+}
+
+.patient-topbar .material-symbols-outlined {
+    font-size: 16px;
+}
+
+.topbar-content,
+.topbar-left,
+.topbar-links {
+    display: flex;
+    align-items: center;
+}
+
+.topbar-content {
+    min-height: 38px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.topbar-left,
+.topbar-links {
+    gap: 22px;
+}
+
+.emergency {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #b61722;
+    font-weight: 700;
+}
+
+.topbar-note {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.topbar-note .material-symbols-outlined {
+    color: #006a61;
+}
+
+.topbar-links a {
+    color: #3f4850;
+    text-decoration: none;
+}
+
+.patient-main-nav,
+.patient-header {
+    background: #faf8ff;
+}
+
+.header-content {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.patient-brand,
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #006194;
+    color: white;
+    font-size: 30px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-text strong {
+    color: #006194;
+    font-size: 17px;
+}
+
+.brand-text small {
+    color: #707881;
+    font-size: 10px;
+}
+
+.header-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 240px;
+    padding: 10px 13px;
+    border-radius: 30px;
+    background: #f2f3ff;
+}
+
+.header-search .material-symbols-outlined {
+    color: #707881;
+    font-size: 20px;
+}
+
+.header-search input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 11px;
+}
+
+.patient-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.patient-nav a {
+    color: #3f4850;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.patient-nav a:hover {
+    color: #006194;
+}
+
+.patient-account {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.notification {
+    position: relative;
+    color: #3f4850;
+}
+
+.account-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.account-avatar {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    background: linear-gradient(135deg,#006194,#006a61);
+    font-weight: 700;
+}
+
+.account-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-width: 130px;
+}
+
+.account-text strong {
+    overflow: hidden;
+    color: #131b2e;
+    font-size: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.account-text small {
+    color: #006a61;
+    font-size: 10px;
+}
+
+.login-link,
+.register-link {
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.login-link {
+    color: #006194;
+}
+
+.register-link {
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: white;
+    background: #006194;
+}
+
+.logout-button {
+    padding: 8px 10px;
+    border: 1px solid #bfc7d2;
+    border-radius: 7px;
+    background: transparent;
+    color: #3f4850;
+    font: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.mobile-menu-button {
+    display: none;
+    border: 0;
+    color: #006194;
+    background: transparent;
+    cursor: pointer;
+}
+
+.patient-main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* FOOTER */
+
+.patient-footer {
+    background: #f2f3ff;
+    color: #3f4850;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding-top: 45px;
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    color: #006194;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.footer-brand .brand-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 25px;
+}
+
+.footer-grid h3 {
+    margin: 0 0 15px;
+    color: #131b2e;
+    font-size: 14px;
+}
+
+.footer-grid p,
+.footer-grid a {
+    display: block;
+    margin: 0 0 9px;
+    color: #3f4850;
+    font-size: 11px;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.footer-grid a:hover {
+    color: #006194;
+}
+
+.footer-grid > div:first-child p {
+    max-width: 330px;
+    margin-top: 14px;
+}
+
+.footer-bottom {
+    padding: 17px 20px;
+    border-top: 1px solid #dce1ef;
+    text-align: center;
+    font-size: 10px;
+}
+
+@media (max-width: 1180px) {
+    .patient-nav {
+        gap: 10px;
+    }
+
+    .patient-nav a {
+        font-size: 10px;
+    }
+
+    .account-text {
+        display: none;
+    }
+}
+
+@media (max-width: 960px) {
+    .header-content {
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .mobile-menu-button {
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .patient-nav {
+        display: none;
+        order: 5;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .patient-nav.open {
+        display: flex;
+    }
+
+    .patient-nav a {
+        padding: 12px 4px;
+        border-top: 1px solid #e2e7ff;
+        font-size: 13px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 620px) {
+    .patient-container {
+        width: calc(100% - 30px);
+    }
+
+    .topbar-note,
+    .topbar-links a:first-child {
+        display: none;
+    }
+
+    .header-search {
+        order: 4;
+        width: 100%;
+    }
+
+    .account-text,
+    .logout-button,
+    .notification {
+        display: none;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}

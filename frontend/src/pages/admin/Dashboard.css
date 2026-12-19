@@ -1,0 +1,257 @@
+
+.admin-dashboard {
+    width: 100%;
+}
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-heading h1 {
+    margin: 0 0 8px;
+    color: #153b59;
+    font-size: 27px;
+}
+
+.dashboard-heading p {
+    color: #718096;
+    margin: 0;
+    font-size: 14px;
+}
+
+.refresh-button {
+    background: #176fa3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 17px;
+    cursor: pointer;
+}
+
+.refresh-button:hover {
+    background: #105b87;
+}
+
+.dashboard-welcome {
+    padding: 25px;
+    border-radius: 13px;
+    background: #e9f4fc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-welcome h2 {
+    color: #174c70;
+    margin: 0 0 9px;
+    font-size: 21px;
+}
+
+.dashboard-welcome p {
+    color: #547287;
+    margin: 0;
+    font-size: 14px;
+}
+
+.dashboard-welcome > span {
+    font-size: 42px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    border: 1px solid #edf1f5;
+}
+
+.dashboard-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-card p {
+    margin: 0 0 13px;
+    color: #718096;
+    font-size: 13px;
+}
+
+.dashboard-card h2 {
+    color: #153b59;
+    font-size: 25px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.dashboard-icon.blue {
+    background: #e5f1ff;
+}
+
+.dashboard-icon.green {
+    background: #e5f7ed;
+}
+
+.dashboard-icon.purple {
+    background: #f0eaff;
+}
+
+.dashboard-icon.orange {
+    background: #fff1db;
+}
+
+.dashboard-icon.pink {
+    background: #ffeaf0;
+}
+
+.dashboard-note {
+    background: white;
+    border-radius: 12px;
+    padding: 23px;
+    margin-top: 25px;
+    line-height: 1.9;
+}
+
+.dashboard-note h3 {
+    margin: 0 0 12px;
+    color: #153b59;
+}
+
+.dashboard-note p {
+    font-size: 14px;
+    color: #60758a;
+    margin: 5px 0;
+}
+
+.dashboard-loading {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    color: #64748b;
+}
+
+.dashboard-error {
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 8px;
+}
+
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ==========================================
+   CHỌN THÁNG THỐNG KÊ
+========================================== */
+
+.dashboard-controls {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.dashboard-month-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dashboard-month-filter span {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.dashboard-month-filter input {
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid #dce3eb;
+    border-radius: 8px;
+    color: #153b59;
+    background: white;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+.dashboard-month-filter input:focus {
+    border-color: #176fa3;
+    box-shadow: 0 0 0 3px rgba(23, 111, 163, 0.1);
+}
+
+.dashboard-card-subtitle {
+    display: block;
+    margin-top: 8px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.dashboard-updating {
+    margin-bottom: 12px;
+    color: #176fa3;
+    font-size: 13px;
+}
+
+.dashboard-note small {
+    display: block;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f5;
+    color: #84909b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .dashboard-controls {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-month-filter input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+

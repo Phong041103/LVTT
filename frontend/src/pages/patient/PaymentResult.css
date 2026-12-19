@@ -1,0 +1,239 @@
+.payment-result-page {
+    min-height: 560px;
+    display: grid;
+    place-items: center;
+    padding: 40px 16px;
+    background: #f7f9fc;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+.payment-result-card {
+    width: min(520px, 100%);
+    padding: 35px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(20, 50, 70, .05);
+}
+
+.payment-result-icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    color: #006194;
+    background: #e7f1fb;
+}
+
+.payment-result-icon .material-symbols-outlined {
+    font-size: 38px;
+}
+
+.payment-result-icon.failed {
+    color: #b42318;
+    background: #fff0ee;
+}
+
+.payment-result-icon.invalid {
+    color: #b42318;
+    background: #fff0ee;
+}
+
+.payment-result-card h1 {
+    margin: 0 0 12px;
+    color: #173b54;
+    font-size: 23px;
+}
+
+.payment-result-card>p {
+    margin: 0;
+    color: #708090;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.payment-result-order {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 24px 0;
+    padding: 15px;
+    border-radius: 9px;
+    background: #f4f8fc;
+}
+
+.payment-result-order small {
+    color: #8794a1;
+    font-size: 9px;
+}
+
+.payment-result-order strong {
+    color: #006194;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.payment-result-hint {
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    color: #765600;
+    background: #fff7df;
+    font-size: 10px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.payment-result-primary,
+.payment-result-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.payment-result-primary {
+    color: white;
+    background: #006194;
+}
+
+.payment-result-primary:hover {
+    background: #004b73;
+}
+
+.payment-result-secondary {
+    border: 1px solid #dce3ec;
+    color: #006194;
+    background: white;
+}
+
+/* Thông báo thanh toán thành công */
+
+.payment-result-card.success-card {
+    animation: paymentSuccessAppear 0.5s ease;
+}
+
+.payment-result-icon.success {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.payment-success-notice {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    margin: 24px 0;
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 12px;
+    color: #166534;
+    text-align: left;
+}
+
+.payment-success-notice>.material-symbols-outlined {
+    font-size: 38px;
+    color: #16a34a;
+    flex-shrink: 0;
+}
+
+.payment-success-notice strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.payment-success-notice p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #15803d;
+}
+
+@keyframes paymentSuccessAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   THANH TOÁN THÀNH CÔNG
+========================================== */
+
+.payment-result-card.success-card {
+    animation: paymentSuccessAppear 0.5s ease;
+}
+
+.payment-result-icon.success {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.payment-success-notice {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    margin: 24px 0;
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 12px;
+    color: #166534;
+    text-align: left;
+}
+
+.payment-success-notice > .material-symbols-outlined {
+    font-size: 38px;
+    color: #16a34a;
+    flex-shrink: 0;
+}
+
+.payment-success-notice strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.payment-success-notice p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #15803d;
+}
+
+.payment-success-detail {
+    margin-bottom: 20px;
+    color: #16a34a;
+    font-size: 13px;
+}
+
+.payment-result-icon.review {
+    color: #a16207;
+    background: #fef3c7;
+}
+
+@keyframes paymentSuccessAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
